@@ -1,1 +1,0 @@
-Edit NAME_HERE in index.html and add gift.png image
